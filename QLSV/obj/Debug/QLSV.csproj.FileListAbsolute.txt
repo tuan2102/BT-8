@@ -1,0 +1,28 @@
+D:\Bài tập 8\QLSV\QLSV\bin\Debug\QLSV.exe.config
+D:\Bài tập 8\QLSV\QLSV\bin\Debug\QLSV.exe
+D:\Bài tập 8\QLSV\QLSV\bin\Debug\QLSV.pdb
+D:\Bài tập 8\QLSV\QLSV\bin\Debug\EntityFramework.dll
+D:\Bài tập 8\QLSV\QLSV\bin\Debug\EntityFramework.SqlServer.dll
+D:\Bài tập 8\QLSV\QLSV\bin\Debug\EntityFramework.xml
+D:\Bài tập 8\QLSV\QLSV\bin\Debug\EntityFramework.SqlServer.xml
+D:\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.csproj.AssemblyReference.cache
+D:\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.Properties.Resources.resources
+D:\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.csproj.GenerateResource.cache
+D:\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.csproj.CoreCompileInputs.cache
+D:\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.csproj.Up2Date
+D:\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.exe
+D:\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.pdb
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\bin\Debug\QLSV.exe.config
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\bin\Debug\QLSV.exe
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\bin\Debug\QLSV.pdb
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\bin\Debug\EntityFramework.dll
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\bin\Debug\EntityFramework.xml
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.Properties.Resources.resources
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.csproj.GenerateResource.cache
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.csproj.Up2Date
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.exe
+C:\Users\LENOVO\Downloads\Bài tập 8\Bài tập 8\QLSV\QLSV\obj\Debug\QLSV.pdb
